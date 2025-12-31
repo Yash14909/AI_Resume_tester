@@ -447,17 +447,17 @@ in the Software without restriction...
 
 ### Get in Touch
 
-- 📧 **Email:** your.email@example.com
+- 📧 **Email:** yashvreddy2043@gmail.com
 - 💼 **LinkedIn:** [Your Profile](https://linkedin.com/in/yourprofile)
-- 🐙 **GitHub:** [@yourusername](https://github.com/yourusername)
+- 🐙 **GitHub:** [@yourusername](https://github.com/Yash14909)
 - 🌐 **Portfolio:** [yourwebsite.com](https://yourwebsite.com)
 
 ### Support
 
 - 🐛 **Bug Reports:** [Open an Issue](https://github.com/yourusername/ai-resume-matcher/issues)
 - 💡 **Feature Requests:** [Submit Here](https://github.com/yourusername/ai-resume-matcher/issues)
-- 📖 **Documentation:** [Wiki](https://github.com/yourusername/ai-resume-matcher/wiki)
-- 💬 **Discussions:** [Community Forum](https://github.com/yourusername/ai-resume-matcher/discussions)
+- 📖 **Documentation:** [Wiki](https://github.com/Yash14909/ai-resume-matcher/wiki)
+- 💬 **Discussions:** [Community Forum](https://github.com/Yash14909/ai-resume-matcher/discussions)
 
 ---
 
@@ -474,13 +474,13 @@ in the Software without restriction...
 
 <div align="center">
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/ai-resume-matcher?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/ai-resume-matcher?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/yourusername/ai-resume-matcher?style=social)
+![GitHub stars](https://img.shields.io/github/stars/Yash14909/ai-resume-matcher?style=social)
+![GitHub forks](https://img.shields.io/github/forks/Yash14909/ai-resume-matcher?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/Yash14909/ai-resume-matcher?style=social)
 
-![GitHub issues](https://img.shields.io/github/issues/yourusername/ai-resume-matcher)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/ai-resume-matcher)
-![GitHub last commit](https://img.shields.io/github/last-commit/yourusername/ai-resume-matcher)
+![GitHub issues](https://img.shields.io/github/issues/Yash14909/ai-resume-matcher)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/Yash14909/ai-resume-matcher)
+![GitHub last commit](https://img.shields.io/github/last-commit/Yash14909/ai-resume-matcher)
 
 </div>
 
@@ -555,7 +555,7 @@ It helps others discover the tool and motivates continued development.
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by [Yashvreddy]**
 
 *Empowering job seekers with AI-driven insights*
 
